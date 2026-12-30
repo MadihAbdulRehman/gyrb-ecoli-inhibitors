@@ -1,0 +1,17 @@
+compound,formula,mw,tpsa,log_p,solubility_esol,lipinski,bioavailability_score,pains,bbb_permeant,intestinal_absorption_percent,ames_toxicity,hepatotoxicity,max_tolerated_dose_log_mg_kg_day,binding_energy_kcal_mol
+Apigenin,C15H10O5,270.24,90.9,1.57,Soluble (-3.23),"Yes, 0 violations",0.55,0 alerts,No,93.25,Yes,No,1.162,-8.439
+Berberine,C20H18NO4+,336.36,40.8,2.06,Moderately soluble (-4.55),"Yes, 0 violations",0.55,0 alerts,Yes,97.147,Yes,Yes,0.144,-8.732
+Ciprofloxacin,C17H18FN3O3,331.34,74.57,1.32,Soluble (-2.41),"Yes, 0 violations",0.55,0 alerts,No,96.466,No,Yes,0.924,-7.317
+Clorobiocin,C35H37ClN2O11,697.13,189.78,5.572,Poorly soluble (-6.62),"No, 2 violations: MW>500, N/O>10",0.17,0 alerts,No,70.231,No,Yes,0.439,-8.189
+Curcumin,C21H20O6,368.38,93.06,3.02,Soluble (-3.94),"Yes, 0 violations",0.55,0 alerts,No,82.19,No,No,0.081,-6.601
+Epigallocatechin gallate,C22H18O11,458.37,197.37,1.01,Soluble (-3.56),"No, 2 violations: N/O>10, NH/OH>5",0.17,1 alert: catechol_A,No,47.395,No,No,0.441,-8.851
+Gepotidacin,C24H28N6O3,448.52,94.28,0.66,Moderately soluble (-4.19),"Yes, 0 violations",0.55,0 alerts,No,86.368,No,Yes,0.02,-8.55
+Kaempferol,C15H10O6,286.24,111.13,1.3,Soluble (-3.33),"Yes, 0 violations",0.55,0 alerts,No,74.29,No,No,0.531,-8.02
+Levofloxacin,C18H20FN3O4,361.37,75.01,1.03,Soluble (-2.69),"Yes, 0 violations",0.55,0 alerts,No,97.397,No,Yes,0.965,-7.718
+Luteolin,C15H10O6,286.24,111.13,1.2,Soluble (-3.07),"Yes, 0 violations",0.55,1 alert: catechol_A,No,81.13,No,No,0.499,-8.9
+Myricetin,C15H10O8,318.24,151.59,0.57,Soluble (-3.04),"Yes, 1 violation: NH/OH>5",0.55,1 alert: catechol_A,No,65.93,No,No,0.51,-8.21
+Nalidixic acid,C12H12N2O3,232.24,72.19,1.43,Soluble (-3.38),"Yes, 0 violations",0.85,0 alerts,No,97.731,No,No,1.09,-7.103
+Quercetin,C15H10O7,302.24,131.36,0.95,Soluble (-3.19),"Yes, 0 violations",0.55,1 alert: catechol_A,No,77.207,No,No,0.499,-8.332
+Resveratrol,C14H12O3,228.24,60.69,2.47,Soluble (-3.62),"Yes, 0 violations",0.55,0 alerts,Yes,90.935,Yes,No,0.331,-7.504
+Zoliflodacin,C22H22FN5O7,487.44,143.31,1.1,Soluble (-3.80),"Yes, 1 violation: N/O>10",0.55,0 alerts,No,81.191,No,Yes,-0.487,-8.778
+Novobiocin (reference),C31H36N2O11,612.6,200.01,3.627,Moderately soluble (-4.83),"No, 2 violations: MW>500, N/O>10",0.17,0 alerts,No,71.504,No,Yes,0.475,-7.55
