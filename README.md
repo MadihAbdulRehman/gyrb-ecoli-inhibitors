@@ -23,15 +23,14 @@
 Docking scores are a ranking inside this setup only. They are not measured binding affinities, and this is an in-silico study, so laboratory testing is still needed.
 
 ## Folder guide
-- `docs/` - proposal, literature review, member task files
 - `data/sequences/` - GenBank records and FASTA files, with accessions
 - `data/compounds/` - compound table with PubChem CIDs and SMILES
 - `src/` - scripts used by Members 1, 2 and 3
 - `docking/` - receptor, prepared ligands, docked poses and Vina logs
 - `results/` - final CSV / Excel result tables
-- `figures/` - final figures used in the manuscript
+- `figures/` - final figures 
 - `manuscript/` - final manuscript draft and references
-- `00_incoming/` - original files received from each member, before sorting
+  
 
 ## Tools
 NCBI GenBank, Biopython, PubChem, AutoDock Vina v1.2.7, PyMOL, SwissADME, pkCSM.
